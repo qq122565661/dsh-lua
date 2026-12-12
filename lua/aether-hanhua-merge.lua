@@ -1,4 +1,5 @@
 -- AETHER / ISLAND UI
+-- 缝合版 v2：脚本库（四合一）+ 移动端性能优化（30fps 视觉节流 / 自适应渲染密度 / 减面 / 自适应降档）
 -- Execute this entire file in a Roblox client Lua environment.
 -- Optional theme art: put Roblox image asset IDs in ThemeImages below.
 local Config = {
@@ -119,7 +120,9 @@ local parented = pcall(function() gui.Parent = game:GetService("CoreGui") end)
 if not parented then gui.Parent = playerGui end
 
 local surfacePart, surfaceGui
-local renderDensity = 2
+local renderDensity = math.min(1.45, math.max(1, ((workspace.CurrentCamera and workspace.CurrentCamera.ViewportSize.Y) or 720) / 900))
+local densityCeiling = renderDensity
+local densityCooldown = 0
 local API = {}
 env.AetherIsland = API
 local function destroy()
@@ -143,7 +146,7 @@ local rootScale = make("UIScale", { Scale = 1 }, root)
 local shell = frame(root, "PerspectiveShell", UDim2.fromScale(0.5, 0.5), UDim2.fromScale(1, 1), WHITE, 1)
 shell.AnchorPoint = Vector2.new(0.5, 0.5)
 local shadows = {}
-for i = 5, 1, -1 do
+for i = 3, 1, -1 do
     local shadow = frame(shell, "SoftShadow", UDim2.new(0, -i * 5, 0, 8 - i * 3), UDim2.new(1, i * 10, 1, i * 8), Color3.new(0, 0, 0), 0.91, 28 + i * 2)
     shadow.ZIndex = 1
     shadows[#shadows + 1] = shadow
@@ -172,7 +175,7 @@ local camera = make("Camera", { FieldOfView = 40, CFrame = CFrame.lookAt(Vector3
 viewport.CurrentCamera = camera
 local sculpture = make("Model", { Name = "Crystal" }, world)
 local crystalParts = {}
-for i = 1, 7 do
+for i = 1, 5 do
     local a = i * math.pi * 2 / 7
     local part = make("Part", {
         Name = "Prism", Anchored = true, CanCollide = false, CanTouch = false, CanQuery = false,
@@ -185,7 +188,7 @@ end
 local rings = {}
 for i = 1, 3 do
     local ring = make("Model", { Name = "Orbit" }, world)
-    for j = 1, 36 do
+    for j = 1, 14 do
         local a = j * math.pi * 2 / 36
         make("Part", {
             Anchored = true, CanCollide = false, CanTouch = false, CanQuery = false,
@@ -200,12 +203,12 @@ local particlesLayer = frame(panel, "Atmosphere", UDim2.fromScale(0, 0), UDim2.f
 particlesLayer.ClipsDescendants = true
 local particles, rain = {}, {}
 local random = Random.new(42)
-for i = 1, 18 do
+for i = 1, 9 do
     local d = frame(particlesLayer, "Mote", UDim2.fromScale(random:NextNumber(), random:NextNumber()), UDim2.fromOffset(i % 3 + 2, i % 3 + 2), state.accent, 0.7, 8)
     accent(d, "BackgroundColor3")
     particles[#particles + 1] = {node = d, x = random:NextNumber(), y = random:NextNumber(), speed = random:NextNumber(0.01, 0.035), phase = random:NextNumber(0, 6)}
 end
-for i = 1, 24 do
+for i = 1, 9 do
     local d = frame(particlesLayer, "Rain", UDim2.fromScale(random:NextNumber(), random:NextNumber()), UDim2.fromOffset(1, random:NextInteger(12, 28)), WHITE, 0.87)
     d.Rotation = 12
     d.Visible = false
@@ -786,6 +789,15 @@ surfaceGui = make("SurfaceGui", {
     AlwaysOnTop = true, LightInfluence = 0, Active = true,
     ZIndexBehavior = Enum.ZIndexBehavior.Sibling, Enabled = false,
 }, playerGui)
+local function setDensity(d, hold)
+    d = math.clamp(d, 0.8, densityCeiling)
+    if math.abs(d - renderDensity) < 0.01 then return end
+    renderDensity = d
+    rootScale.Scale = d
+    if surfaceGui then surfaceGui.CanvasSize = Vector2.new(math.floor(980 * d), math.floor(624 * d)) end
+    densityCooldown = hold or 2.5
+end
+API.SetDensity = setDensity
 root.Parent = surfaceGui
 root.Position = UDim2.fromScale(0.5, 0.5)
 rootScale.Scale = renderDensity
@@ -988,21 +1000,36 @@ local function spring(x, v, goal, frequency, dt)
     return goal + (offset + c * dt) * decay, (v - frequency * c * dt) * decay
 end
 local elapsed, fpsTime, fpsFrames = 0, 0, 0
+local visualAccum = 0
 local rootPosition = position
 connect(RunService.RenderStepped, function(rawDt)
     local dt = math.min(rawDt, 1 / 20)
     elapsed = elapsed + dt
     fpsTime, fpsFrames = fpsTime + rawDt, fpsFrames + 1
-    if fpsTime >= 0.65 then
-        fpsLabel.Text = tostring(math.floor(fpsFrames / fpsTime + 0.5)) .. " FPS / 3D OVERLAY"
+    densityCooldown = math.max(0, densityCooldown - rawDt)
+    if fpsTime >= 0.8 then
+        local fps = fpsFrames / fpsTime
+        fpsLabel.Text = tostring(math.floor(fps + 0.5)) .. " FPS / 3D OVERLAY"
+        if state.open and densityCooldown <= 0 then
+            if fps < 38 and renderDensity > 0.8 then
+                setDensity(renderDensity - 0.15, 2.5)
+            elseif fps > 58 and renderDensity < densityCeiling then
+                setDensity(math.min(densityCeiling, renderDensity + 0.1), 8)
+            end
+        end
         fpsTime, fpsFrames = 0, 0
     end
-    for i, b in ipairs(bars) do
-        local height = 3 + (math.sin(elapsed * 4.4 + i * 0.9) * 0.5 + 0.5) * (state.open and 7 or 4)
-        b.Size = UDim2.fromOffset(2, height)
-        b.Position = UDim2.fromOffset(88 + i * 4, 14 - height / 2)
+    visualAccum = visualAccum + dt
+    local visualTick = visualAccum >= (1 / 30)
+    if visualTick then
+        visualAccum = 0
+        for i, b in ipairs(bars) do
+            local height = 3 + (math.sin(elapsed * 4.4 + i * 0.9) * 0.5 + 0.5) * (state.open and 7 or 4)
+            b.Size = UDim2.fromOffset(2, height)
+            b.Position = UDim2.fromOffset(88 + i * 4, 14 - height / 2)
+        end
+        islandDot.BackgroundTransparency = 0.12 + (math.sin(elapsed * 2) + 1) * 0.15
     end
-    islandDot.BackgroundTransparency = 0.12 + (math.sin(elapsed * 2) + 1) * 0.15
     openAmount, openVelocity = spring(openAmount, openVelocity, targetOpen, 14 / state.motion, dt)
     if not state.open and openAmount < 0.04 then root.Visible = false; surfaceGui.Enabled = false; return end
     if not root.Visible then return end
@@ -1034,6 +1061,7 @@ connect(RunService.RenderStepped, function(rawDt)
     local center = ray.Origin + ray.Direction * (planeDistance / math.max(0.1, forward))
     local pixelWorld = 2 * planeDistance * math.tan(math.rad(currentCamera.FieldOfView) / 2) / math.max(1, currentCamera.ViewportSize.Y)
     local scale = pixelWorld * targetFit * (0.16 + 0.84 * p)
+    if visualTick then
     surfacePart.Size = Vector3.new(980 * scale, 624 * scale, 0.01)
     surfacePart.CFrame = CFrame.new(center) * currentCamera.CFrame.Rotation * CFrame.Angles(tilt.Y * math.rad(14), tilt.X * math.rad(19), 0)
     local visibility = state.open and p or math.clamp((p - 0.08) / 0.92, 0, 1)
@@ -1062,6 +1090,7 @@ connect(RunService.RenderStepped, function(rawDt)
     end
     if state.rain then
         for _, d in ipairs(rain) do d.node.Position = UDim2.fromScale((d.x - elapsed * 0.035) % 1, (d.y + elapsed * d.speed) % 1) end
+    end
     end
 end)
 
