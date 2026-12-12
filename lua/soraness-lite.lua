@@ -771,7 +771,7 @@ task.spawn(function()
         if os.clock() - started < 40 then
             task.wait(2.5)
         else
-            task.wait(1.5)
+            task.wait(4)
         end
     end
 end)
