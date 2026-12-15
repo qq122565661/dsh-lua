@@ -2,7 +2,7 @@
   "fuse": false,
   "minVersion": "2.2",
   "salt": "zx-suture-2.2",
-  "maxUsers": 2,
+  "maxUsers": 1,
   "updated": "2026-12-13 15:16:48",
   "keys": [
     {
@@ -11,7 +11,8 @@
       "expire": 1797779806,
       "hwid": "1A2B3C4D-00FF",
       "users": [],
-      "enabled": true
+      "enabled": true,
+      "maxUsers": 1
     },
     {
       "hash": "8C7779EAC0C6CCDB",
@@ -19,7 +20,8 @@
       "expire": 1797779806,
       "hwid": "",
       "users": [],
-      "enabled": true
+      "enabled": true,
+      "maxUsers": 1
     },
     {
       "hash": "B9C3632FB4B6D01C",
@@ -27,7 +29,8 @@
       "expire": 1797779806,
       "hwid": "",
       "users": [],
-      "enabled": true
+      "enabled": true,
+      "maxUsers": 1
     }
   ]
 }
