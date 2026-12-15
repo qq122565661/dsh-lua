@@ -1,6 +1,6 @@
 {
   "fuse": false,
-  "minVersion": "2.2",
+  "minVersion": "3.9.4",
   "salt": "zx-suture-2.2",
   "maxUsers": 1,
   "updated": "2026-12-13 15:16:48",
