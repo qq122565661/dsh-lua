@@ -3,7 +3,7 @@
   "minVersion": "3.9.4",
   "salt": "zx-suture-2.2",
   "maxUsers": 1,
-  "updated": "2026-12-13 15:16:48",
+  "updated": "2026-12-15 16:22:28",
   "keys": [
     {
       "hash": "35B7FAD643CD580D",
@@ -27,6 +27,186 @@
       "hash": "B9C3632FB4B6D01C",
       "plan": "测试卡",
       "expire": 1797779806,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "6AC52FD30B1DCCEE",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "1319547A11B24987",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "6C198CFE6D4161DD",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "3DE20856717A8231",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "EF6EC471540E4816",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "16DB2E5C4EF120D9",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "5FA9580B7D556B42",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "32A9EA0DC441041A",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "5756C101ABCBD24A",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "4426F541F0CAC738",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "DACDA77FA5A95E5C",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "E42C431B259F6FE0",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "78912AA4B581A823",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "754BA15BAD01E12A",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "1CF8917787A926FE",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "7877693EC698F34F",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "9F38337A17ACCBE5",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "D1D934E8B9C27539",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "9F086692A2BD135F",
+      "plan": "月卡",
+      "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "58C973FF7DE56D0A",
+      "plan": "月卡",
+      "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
