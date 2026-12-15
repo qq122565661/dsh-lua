@@ -3,7 +3,7 @@
   "minVersion": "3.9.4",
   "salt": "zx-suture-2.2",
   "maxUsers": 1,
-  "updated": "2026-12-15 16:22:28",
+  "updated": "2026-12-15 16:42:01",
   "keys": [
     {
       "hash": "35B7FAD643CD580D",
@@ -207,6 +207,96 @@
       "hash": "58C973FF7DE56D0A",
       "plan": "月卡",
       "expire": 1799943748,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "EFC2D2D9C14AE026",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "A7A0C3FC66158DEF",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "3C9F2EA2A7FFA7DD",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "05AE99C6DF94873F",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "FC82336B4231A702",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "0277A4B6896AD8D3",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "0CCFAF87FF58491E",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "3E19C0F7D38C5306",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "D11529BE33CEE927",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "837FBE4F5D5FAE14",
+      "plan": "永久卡",
+      "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
