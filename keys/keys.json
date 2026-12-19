@@ -1,342 +1,315 @@
 {
   "fuse": false,
-  "minVersion": "3.9.7",
+  "minVersion": "3.9.8",
+  "salt": "zx-suture-2.2",
+  "maxUsers": 1,
   "updated": "2026-12-19 10:16:32",
   "keys": [
     {
-      "key": "ZX-CMDG-GJEZ-2DGQ",
+      "hash": "35B7FAD643CD580D",
       "plan": "测试卡",
       "expire": 1797779806,
       "hwid": "1A2B3C4D-00FF",
+      "users": [],
       "enabled": true,
-      "note": ""
+      "maxUsers": 1
     },
     {
-      "key": "ZX-L8H6-9TGD-JM5A",
+      "hash": "8C7779EAC0C6CCDB",
       "plan": "测试卡",
       "expire": 1797779806,
       "hwid": "",
+      "users": [],
       "enabled": true,
-      "note": ""
+      "maxUsers": 1
     },
     {
-      "key": "ZX-T9KP-2QHA-XZ8J",
+      "hash": "B9C3632FB4B6D01C",
       "plan": "测试卡",
       "expire": 1797779806,
       "hwid": "",
+      "users": [],
       "enabled": true,
-      "note": ""
+      "maxUsers": 1
     },
     {
-      "key": "ZX-P2GN-597V-BXMA",
+      "hash": "6AC52FD30B1DCCEE",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-XQYR-XXGM-NVKL",
+      "hash": "1319547A11B24987",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-92E7-FPVQ-B9X2",
+      "hash": "6C198CFE6D4161DD",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-HM7X-X2UM-EMYB",
+      "hash": "3DE20856717A8231",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-ZZJC-XC89-Z6S2",
+      "hash": "EF6EC471540E4816",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-S884-5YE4-RGV8",
+      "hash": "16DB2E5C4EF120D9",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-VUTB-6RTK-KBML",
+      "hash": "5FA9580B7D556B42",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-JQRJ-EW5R-7EX8",
+      "hash": "32A9EA0DC441041A",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-9YFB-JYAQ-UAXY",
+      "hash": "5756C101ABCBD24A",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-2MNU-SNMQ-GL9W",
+      "hash": "4426F541F0CAC738",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-QXQC-6RWZ-XZ6J",
+      "hash": "DACDA77FA5A95E5C",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-4B5U-3DUR-JCJ7",
+      "hash": "E42C431B259F6FE0",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-C3UF-6SWP-S8LW",
+      "hash": "78912AA4B581A823",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-K8WZ-8WV5-XU4G",
+      "hash": "754BA15BAD01E12A",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-M9ZZ-EH2G-L7BE",
+      "hash": "1CF8917787A926FE",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-NZZW-6CN7-THWQ",
+      "hash": "7877693EC698F34F",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-YH44-LCAD-Y7K9",
+      "hash": "9F38337A17ACCBE5",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-GKSJ-H7YV-RJZ2",
+      "hash": "D1D934E8B9C27539",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-VATH-KRMB-BXYY",
+      "hash": "9F086692A2BD135F",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-R9PS-RJK2-HMC7",
+      "hash": "58C973FF7DE56D0A",
       "plan": "月卡",
       "expire": 1799943748,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "150赞活动",
       "maxUsers": 1
     },
     {
-      "key": "ZX-YRFN-ZFEJ-8T7A",
+      "hash": "EFC2D2D9C14AE026",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-7LG6-TP2S-JG4M",
+      "hash": "A7A0C3FC66158DEF",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-VUKJ-27LG-5E2A",
+      "hash": "3C9F2EA2A7FFA7DD",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-BU4W-KUZV-SKE6",
+      "hash": "05AE99C6DF94873F",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-ETGF-AQG7-G6YB",
+      "hash": "FC82336B4231A702",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-2YUR-L299-8J5F",
+      "hash": "0277A4B6896AD8D3",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-UB2G-AGVP-HDJV",
+      "hash": "0CCFAF87FF58491E",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-ZE39-JSG2-Q9QV",
+      "hash": "3E19C0F7D38C5306",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-NNMS-5F4V-VSED",
+      "hash": "D11529BE33CEE927",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-4XY3-Y9H6-ULVA",
+      "hash": "837FBE4F5D5FAE14",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "永久卡",
       "maxUsers": 1
     },
     {
-      "key": "ZX-NCC6-FKU6-TMBZ",
+      "hash": "968D62BCCF1E2417",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
       "users": [],
       "enabled": true,
-      "note": "不限人数永久卡",
       "maxUsers": -1
     }
-  ],
-  "maxUsers": 1
+  ]
 }
