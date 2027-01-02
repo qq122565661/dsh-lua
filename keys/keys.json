@@ -3,7 +3,7 @@
   "minVersion": "3.9.8",
   "salt": "zx-suture-2.2",
   "maxUsers": 1,
-  "updated": "2026-12-25 10:40:56",
+  "updated": "2027-01-02 06:51:59",
   "keys": [
     {
       "hash": "35B7FAD643CD580D",
@@ -367,6 +367,15 @@
     },
     {
       "hash": "51C095CF525E73C8",
+      "plan": "永久卡",
+      "expire": 0,
+      "hwid": "",
+      "users": [],
+      "enabled": true,
+      "maxUsers": 1
+    },
+    {
+      "hash": "BCEFDC844C87470D",
       "plan": "永久卡",
       "expire": 0,
       "hwid": "",
